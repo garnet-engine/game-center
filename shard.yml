@@ -1,0 +1,10 @@
+name: garnet-game-center
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Apple Game Center (GameKit + iCloud) platform services provider for Garnet on macOS and iOS
+
+dependencies:
+  garnet-services:
+    github: garnet-engine/services
+    branch: main
